@@ -370,5 +370,4 @@ def stack():
 
 header()
 about()
-projects()
 stack()
